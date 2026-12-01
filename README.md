@@ -1,6 +1,6 @@
-# leadflow
+# LeadFlow AI & Call Center B2B — Prospecting CRM & Outreach
 
-LeadFlow AI & Call Center B2B: prospecting CRM with Google Maps enrichment, Firebase RTDB sync, bulk WhatsApp outreach, and email dispatch.
+**LeadFlow AI** is a B2B prospecting CRM and outbound operations hub featuring Google Contacts (34-column) & TSV/CSV ingestion, real-time **Firebase Realtime Database** synchronization, a built-in database manager, personalized Gmail/Mailto dispatch, and bulk WhatsApp campaign orchestration with Chrome Manifest V3 extensions.
 
 ## Links
 - **Portfolio:** https://dimensionalpulsar-portafolios.static.hf.space
